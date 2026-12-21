@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<neta charset='utf-8'>
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script> 
+$(document).ready(function(){
+  $("#flip").click(function(){
+    $("#panel").slideToggle("slow");
+  });
+});
+
+$(document).ready(function(){
+  $("#flip2").click(function(){
+    $("#panel2").slideToggle("slow");
+  });
+});
+
+$(document).ready(function(){
+  $("#flip3").click(function(){
+    $("#panel3").slideToggle("slow");
+  });
+});
+</script>
+<style> 
+#panel, #flip {
+  padding: 5px;
+  text-align: center;
+  background-color: #e5eecc;
+  border: solid 1px #c3c3c3;
+}
+
+#panel {
+  padding: 50px;
+  display: none;
+}
+
+#panel2, #flip2 {
+  padding: 5px;
+  text-align: center;
+  background-color: #e5eecc;
+  border: solid 1px #c3c3c3;
+}
+
+#panel2 {
+  padding: 50px;
+  display: none;
+}
+
+#panel3, #flip3 {
+  padding: 5px;
+  text-align: center;
+  background-color: #e5eecc;
+  border: solid 1px #c3c3c3;
+}
+
+#panel3 {
+  padding: 50px;
+  display: none;
+}
+
+</style>
+</head>
+<body>
+ 
+<div id="flip" class="w3-panel w3-info"><img src='images.jpg'><h1>什麼是眼跳遮蔽</h1></div>
+<div id="panel" class="w3-panel w3-pale-blue w3-leftbar w3-rightbar w3-border-blue"><h1>人類眼球快速轉動（眼跳）時，視覺成像會瞬間模糊。大腦為了避免視線晃動造成不適，會主動抑制這段期間（每次約數十毫秒）的視覺神經訊號，並將轉動後的清晰畫面填補回感知記憶中。</h1></div>
+
+<div id="flip2" class="w3-panel w3-danger"style="text-align:left;"><img src='images (1).jpg'style="text-align:left;"><h2>什麼是真空衰變理論</h2></div>
+<div id="panel2" class="w3-panel w3-pale-red w3-leftbar w3-border-red"style="text-align:left;"><h2>依據目前的粒子物理標準模型與希格斯玻色子質量，物理學家在數學上推導出我們的宇宙真空「有可能」處於亞穩態（假真空）。</h2></div>
+
+<div id="flip3" class="w3-panel w3-note"style="text-align:right;"><img src='images (2).jpg'style="text-align:right;"><h3>什麼是亞穩態（假真空）</h3></div>
+<div id="panel3" class="w3-panel w3-yellow w3-topbar w3-bottombar w3-border-amber"style="text-align:right;"><h3>「亞穩態」就像是球卡在半山腰的小坑裡、以為自己已經掉到最底部了，而「假真空」指的就是我們整個宇宙可能正處於這種半山腰的狀態。</h3></div>
+
+</body>
+</html>
